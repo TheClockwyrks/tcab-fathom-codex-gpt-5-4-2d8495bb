@@ -1,0 +1,44 @@
+:root {
+  color: #e6edf3;
+  background: #03060c;
+  font-family:
+    "SFMono-Regular", "Cascadia Mono", "Liberation Mono", Menlo, Consolas,
+    monospace;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(10, 20, 34, 0.4), transparent 48%),
+    linear-gradient(180deg, #050a14 0%, #03060c 100%);
+}
+
+body {
+  display: grid;
+  place-items: center;
+}
+
+.shell {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+}
+
+canvas {
+  display: block;
+  max-width: 100vw;
+  max-height: 100vh;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  background: #03060c;
+  box-shadow:
+    0 0 0 1px rgba(36, 80, 107, 0.4),
+    0 0 48px rgba(36, 80, 107, 0.18);
+}
